@@ -19,6 +19,14 @@ Control your OpenCode sessions from Android and iOS. Start tasks, follow agent p
 [Google Play](https://play.google.com/store/apps/details?id=app.getopencode) · [iOS TestFlight](https://testflight.apple.com/join/ddcE5Wzz) · [Website](https://getopencode.app) · [GitHub](https://github.com/alvarolorentedev/opencode-mobile)
 
 
+### 📋 OpenCode Taskfeed
+
+**Turn your GitHub backlog into AI coding agent work.**
+
+Label an issue, run your existing OpenCode agents or Flowgraph workflows in isolated worktrees, and review the resulting draft PR. No additional model API for orchestration, no separate backlog, and no automatic merge.
+
+[GitHub](https://github.com/alvarolorentedev/opencode-taskfeed) · [npm](https://www.npmjs.com/package/@alvarolorentedev/opencode-taskfeed) · [See a real run](https://github.com/alvarolorentedev/taskfeed-playground/issues/7)
+
 ### 🔀 OpenCode Flowgraph
 
 **Turn AI agents into repeatable engineering workflows.**
